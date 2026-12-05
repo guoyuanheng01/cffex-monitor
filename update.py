@@ -43,14 +43,33 @@ def parse(raw,date,product):
         if not all(counts.values()): raise ValueError('单侧排名缺失 '+contract)
         coverage.append({'contract':contract,'long_count':counts[6],'short_count':counts[9],'citic_long':found[6],'citic_short':found[9]})
     return {'groups':totals,'coverage':coverage}
-def fetch(date,product):
-    d=dt.date.fromisoformat(date); path=f'/sj/ccpm/{d:%Y%m}/{d:%d}/{product}_1.csv'
-    url='https://www.cffex.com.cn'+path
-    req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Referer':'https://www.cffex.com.cn/ccpm/'})
-    with urllib.request.urlopen(req,timeout=20) as r: raw=r.read()
-    try: out=parse(raw,date,product)
-    except UnicodeDecodeError: out=parse(raw.decode('utf-8-sig'),date,product)
-    out['source']=url; return out
+
+def fetch(date, product):
+    d = dt.date.fromisoformat(date)
+    path = f'/sj/ccpm/{d:%Y%m}/{d:%d}/{product}_1.csv'
+
+    url = 'http://www.cffex.com.cn' + path
+
+    req = urllib.request.Request(
+        url,
+        headers={
+            'User-Agent': 'Mozilla/5.0',
+            'Referer': 'http://www.cffex.com.cn/cn/index.html',
+            'Accept': '*/*'
+        }
+    )
+
+    with urllib.request.urlopen(req, timeout=10) as r:
+        raw = r.read()
+
+    try:
+        out = parse(raw, date, product)
+    except UnicodeDecodeError:
+        out = parse(raw.decode('utf-8-sig'), date, product)
+
+    out['source'] = url
+    return out
+
 
 def save(archive):
     FILE.write_text(json.dumps(archive,ensure_ascii=False,indent=2),encoding='utf-8')
