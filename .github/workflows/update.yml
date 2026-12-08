@@ -4,7 +4,8 @@ name: Update and publish dashboard
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 9,11,13 * * 1-5'
+    - cron: '23,53 9-13 * * 1-5'
+    - cron: '23 14 * * 1-5'
 
 permissions:
   contents: write
