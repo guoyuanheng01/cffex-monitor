@@ -2648,10 +2648,224 @@
         ],
         "source": "http://www.cffex.com.cn/sj/ccpm/202612/16/IM_1.csv"
       }
+    },
+    "2026-12-17": {
+      "IF": {
+        "groups": {
+          "citic": {
+            "long": 36223,
+            "short": 54952,
+            "dl": -2705,
+            "ds": -2457
+          },
+          "other": {
+            "long": 196141,
+            "short": 198644,
+            "dl": -427,
+            "ds": -1338
+          },
+          "all": {
+            "long": 232364,
+            "short": 253596,
+            "dl": -3132,
+            "ds": -3795
+          }
+        },
+        "coverage": [
+          {
+            "contract": "IF2612",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IF2701",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IF2703",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IF2706",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          }
+        ],
+        "source": "http://www.cffex.com.cn/sj/ccpm/202612/17/IF_1.csv"
+      },
+      "IH": {
+        "groups": {
+          "citic": {
+            "long": 12695,
+            "short": 18474,
+            "dl": -1166,
+            "ds": -1103
+          },
+          "other": {
+            "long": 63543,
+            "short": 72069,
+            "dl": -2749,
+            "ds": -3147
+          },
+          "all": {
+            "long": 76238,
+            "short": 90543,
+            "dl": -3915,
+            "ds": -4250
+          }
+        },
+        "coverage": [
+          {
+            "contract": "IH2612",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IH2701",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IH2703",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IH2706",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          }
+        ],
+        "source": "http://www.cffex.com.cn/sj/ccpm/202612/17/IH_1.csv"
+      },
+      "IC": {
+        "groups": {
+          "citic": {
+            "long": 43048,
+            "short": 58310,
+            "dl": -5082,
+            "ds": -4035
+          },
+          "other": {
+            "long": 183115,
+            "short": 182397,
+            "dl": -4857,
+            "ds": -9324
+          },
+          "all": {
+            "long": 226163,
+            "short": 240707,
+            "dl": -9939,
+            "ds": -13359
+          }
+        },
+        "coverage": [
+          {
+            "contract": "IC2612",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IC2701",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IC2703",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IC2706",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          }
+        ],
+        "source": "http://www.cffex.com.cn/sj/ccpm/202612/17/IC_1.csv"
+      },
+      "IM": {
+        "groups": {
+          "citic": {
+            "long": 80045,
+            "short": 108671,
+            "dl": -9830,
+            "ds": -9707
+          },
+          "other": {
+            "long": 302737,
+            "short": 319814,
+            "dl": -17873,
+            "ds": -17069
+          },
+          "all": {
+            "long": 382782,
+            "short": 428485,
+            "dl": -27703,
+            "ds": -26776
+          }
+        },
+        "coverage": [
+          {
+            "contract": "IM2612",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IM2701",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IM2703",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          },
+          {
+            "contract": "IM2706",
+            "long_count": 20,
+            "short_count": 20,
+            "citic_long": true,
+            "citic_short": true
+          }
+        ],
+        "source": "http://www.cffex.com.cn/sj/ccpm/202612/17/IM_1.csv"
+      }
     }
   },
   "attempt": {
-    "time": "2026-12-16T23:03:05+08:00",
+    "time": "2026-12-17T18:08:00+08:00",
     "errors": []
   }
 }
